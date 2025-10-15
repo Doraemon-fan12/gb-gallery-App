@@ -1,0 +1,35 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Security - Sensitive files
+keystore.properties
+*.keystore
+*.jks
+app/google-services.json
+release.keystore
+app/release-keystore.jks
+
+# API Keys and secrets
+*.key
+*.pem
+*secret*
+*password*
+
+# Firebase
+google-services.json
+
+# GitHub token configuration
+github.properties
